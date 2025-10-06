@@ -1,0 +1,10 @@
+This file is being used to add a paragraph explaining the extra credit as requested by the instructor/assignment.
+
+Prompt: "You get to choose what the program does if the user aborts the menu. After you implement the code, write a short paragraph explaining why you choose the return function that you did."
+
+Answer:
+I chose to return -1 when the user aborts because that's outside any reasonable valid range.
+The caller can check if the return value is -1 to detect that the user chose to exit rather than providing valid input.
+This is simple and doesn't require complex error handling like exceptions.
+The limitation is that if -1 were ever a valid input value, this approach would fail,
+but for most practical use cases (like menu choices, ages, scores, etc.), -1 is safely out of range.

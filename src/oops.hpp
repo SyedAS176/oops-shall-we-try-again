@@ -2,4 +2,5 @@
 
 #include <string>
 
-std::string oops();
+//Function declaration
+int oops(int lowerBound, int upperBound, const std::string& prompt, const std::string& errorMessage, int defaultValue = -1);
